@@ -1,0 +1,12 @@
+# Ficheiro da AT: cada utilizador descarrega o seu
+dados_svat/*.xlsx
+
+# SAF-T reais e resultados nunca entram no repositório
+*.xml
+*.zip
+*.xlsx
+!exemplos/exemplo_sintetico.xml
+
+__pycache__/
+.pytest_cache/
+.venv/

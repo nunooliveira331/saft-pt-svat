@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ficheiro inventado para demonstração e testes. Não corresponde a nenhuma empresa. -->
+<AuditFile xmlns="urn:OECD:StandardAuditFile-Tax:PT_1.04_01">
+  <Header>
+    <AuditFileVersion>1.04_01</AuditFileVersion>
+    <CompanyID>999999990</CompanyID>
+    <TaxRegistrationNumber>999999990</TaxRegistrationNumber>
+    <TaxAccountingBasis>C</TaxAccountingBasis>
+    <CompanyName>Empresa Exemplo, Lda</CompanyName>
+    <FiscalYear>2026</FiscalYear>
+    <StartDate>2026-01-01</StartDate>
+    <EndDate>2026-01-31</EndDate>
+    <CurrencyCode>EUR</CurrencyCode>
+    <DateCreated>2026-02-01</DateCreated>
+    <TaxEntity>Sede</TaxEntity>
+    <ProductCompanyTaxID>999999990</ProductCompanyTaxID>
+    <SoftwareCertificateNumber>0</SoftwareCertificateNumber>
+    <ProductID>Exemplo/Exemplo</ProductID>
+    <ProductVersion>1.0</ProductVersion>
+  </Header>
+  <MasterFiles>
+    <GeneralLedgerAccounts>
+      <TaxonomyReference>S</TaxonomyReference>
+      <Account>
+        <AccountID>11</AccountID>
+        <AccountDescription>Caixa</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>100.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GR</GroupingCategory>
+      </Account>
+      <Account>
+        <AccountID>111</AccountID>
+        <AccountDescription>Caixa da sede</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>100.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GM</GroupingCategory>
+        <GroupingCode>11</GroupingCode>
+        <TaxonomyCode>1</TaxonomyCode>
+      </Account>
+      <Account>
+        <AccountID>21</AccountID>
+        <AccountDescription>Clientes</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GR</GroupingCategory>
+      </Account>
+      <Account>
+        <AccountID>211</AccountID>
+        <AccountDescription>Clientes c/c</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GA</GroupingCategory>
+        <GroupingCode>21</GroupingCode>
+      </Account>
+      <Account>
+        <AccountID>2111</AccountID>
+        <AccountDescription>Clientes gerais</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GA</GroupingCategory>
+        <GroupingCode>211</GroupingCode>
+      </Account>
+      <Account>
+        <AccountID>21111</AccountID>
+        <AccountDescription>Cliente Exemplo</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>0.00</ClosingCreditBalance>
+        <GroupingCategory>GM</GroupingCategory>
+        <GroupingCode>2111</GroupingCode>
+        <TaxonomyCode>10</TaxonomyCode>
+      </Account>
+      <Account>
+        <AccountID>71</AccountID>
+        <AccountDescription>Vendas</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>100.00</ClosingCreditBalance>
+        <GroupingCategory>GR</GroupingCategory>
+      </Account>
+      <Account>
+        <AccountID>711</AccountID>
+        <AccountDescription>Vendas de mercadorias</AccountDescription>
+        <OpeningDebitBalance>0.00</OpeningDebitBalance>
+        <OpeningCreditBalance>0.00</OpeningCreditBalance>
+        <ClosingDebitBalance>0.00</ClosingDebitBalance>
+        <ClosingCreditBalance>100.00</ClosingCreditBalance>
+        <GroupingCategory>GM</GroupingCategory>
+        <GroupingCode>71</GroupingCode>
+        <TaxonomyCode>506</TaxonomyCode>
+      </Account>
+    </GeneralLedgerAccounts>
+    <Customer>
+      <CustomerID>C1</CustomerID>
+      <AccountID>21111</AccountID>
+      <CustomerTaxID>999999990</CustomerTaxID>
+      <CompanyName>Cliente Exemplo</CompanyName>
+    </Customer>
+  </MasterFiles>
+  <GeneralLedgerEntries>
+    <NumberOfEntries>2</NumberOfEntries>
+    <TotalDebit>200.00</TotalDebit>
+    <TotalCredit>200.00</TotalCredit>
+    <Journal>
+      <JournalID>VD</JournalID>
+      <Description>Vendas</Description>
+      <Transaction>
+        <TransactionID>2026-01-15 VD 1</TransactionID>
+        <Period>1</Period>
+        <TransactionDate>2026-01-15</TransactionDate>
+        <SourceID>exemplo</SourceID>
+        <Description>Venda a dinheiro</Description>
+        <DocArchivalNumber>1</DocArchivalNumber>
+        <TransactionType>N</TransactionType>
+        <GLPostingDate>2026-01-15</GLPostingDate>
+        <CustomerID>C1</CustomerID>
+        <Lines>
+          <DebitLine>
+            <RecordID>1</RecordID>
+            <AccountID>21111</AccountID>
+            <SystemEntryDate>2026-01-15T10:00:00</SystemEntryDate>
+            <Description>Fatura 1</Description>
+            <DebitAmount>100.00</DebitAmount>
+          </DebitLine>
+          <CreditLine>
+            <RecordID>2</RecordID>
+            <AccountID>711</AccountID>
+            <SystemEntryDate>2026-01-15T10:00:00</SystemEntryDate>
+            <Description>Fatura 1</Description>
+            <CreditAmount>100.00</CreditAmount>
+          </CreditLine>
+        </Lines>
+      </Transaction>
+    </Journal>
+    <Journal>
+      <JournalID>CX</JournalID>
+      <Description>Caixa</Description>
+      <Transaction>
+        <TransactionID>2026-01-20 CX 1</TransactionID>
+        <Period>1</Period>
+        <TransactionDate>2026-01-20</TransactionDate>
+        <SourceID>exemplo</SourceID>
+        <Description>Recebimento</Description>
+        <DocArchivalNumber>1</DocArchivalNumber>
+        <TransactionType>N</TransactionType>
+        <GLPostingDate>2026-01-20</GLPostingDate>
+        <CustomerID>C1</CustomerID>
+        <Lines>
+          <DebitLine>
+            <RecordID>1</RecordID>
+            <AccountID>111</AccountID>
+            <SystemEntryDate>2026-01-20T10:00:00</SystemEntryDate>
+            <Description>Recibo 1</Description>
+            <DebitAmount>100.00</DebitAmount>
+          </DebitLine>
+          <CreditLine>
+            <RecordID>2</RecordID>
+            <AccountID>21111</AccountID>
+            <SystemEntryDate>2026-01-20T10:00:00</SystemEntryDate>
+            <Description>Recibo 1</Description>
+            <CreditAmount>100.00</CreditAmount>
+          </CreditLine>
+        </Lines>
+      </Transaction>
+    </Journal>
+  </GeneralLedgerEntries>
+</AuditFile>
